@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "title": "Who lives here",
+    "subtitle": "New York City's population by race and ethnicity, every census 1900 to 2020",
+    "source": "U.S. Census Bureau. Figures for 1900-1990 from Campbell Gibson and Kay Jung, 'Historical Census Statistics on Population Totals by Race, 1790 to 1990, and by Hispanic Origin, 1970 to 1990, for Large Cities and Other Urban Places in the United States' (Population Division Working Paper No. 76, 2005), New York city table. Figures for 2000, 2010 and 2020 from the decennial census (Summary File 1 / P.L. 94-171 redistricting files). Compiled and cross-checked against the Census Bureau via the 'Demographic history of New York City' reference table.",
+    "note": "Race categories are 'race alone' as recorded by the census, so White, Black, Asian and Pacific Islander, and Other or multiracial sum to roughly 100% in every year. Hispanic or Latino is an ethnicity that the census counts separately; most Hispanic New Yorkers also appear inside one of the race bars (historically most often White). The Hispanic series is shown to track the city's largest ethnic group and is not additive with the race bars. Counts are derived from each group's published share multiplied by the census total for that year and may differ from published counts by small rounding amounts.",
+    "geography": "All years use the five-borough City of New York, consolidated in 1898. Boundaries are essentially constant across the whole series."
+  },
+  "timeline": { "first": 1900, "last": 2020, "step": 10 },
+  "years": [1900, 1910, 1920, 1930, 1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020],
+  "totals": [3437202, 4766883, 5620048, 6930446, 7454995, 7891957, 7781984, 7894862, 7071639, 7322564, 8008278, 8175133, 8804190],
+  "groups": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "#3d5a80",
+      "from": 1900,
+      "pct": [98.04, 97.95, 97.14, 95.08, 93.59, 90.17, 85.33, 76.62, 60.72, 52.26, 44.66, 44.00, 34.09]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "#bb3e03",
+      "from": 1900,
+      "pct": [1.76, 1.92, 2.71, 4.73, 6.15, 9.47, 13.98, 21.13, 25.23, 28.71, 26.59, 25.55, 22.08]
+    },
+    {
+      "id": "asian",
+      "name": "Asian and Pacific Islander",
+      "color": "#2a9d8f",
+      "from": 1900,
+      "pct": [0.19, 0.12, 0.14, 0.19, 0.24, 0.27, 0.55, 1.20, 3.27, 7.00, 9.90, 12.77, 15.73]
+    },
+    {
+      "id": "other",
+      "name": "Other or multiracial",
+      "color": "#8367c7",
+      "from": 1900,
+      "pct": [0, 0.01, 0, 0.01, 0.01, 0.08, 0.13, 1.06, 10.77, 12.02, 18.85, 17.68, 28.11]
+    },
+    {
+      "id": "hispanic",
+      "name": "Hispanic or Latino",
+      "color": "#e09f3e",
+      "from": 1970,
+      "overlay": true,
+      "pct": [null, null, null, null, 1.62, null, null, 16.20, 19.88, 24.36, 26.98, 28.58, 28.29]
+    }
+  ],
+  "nhwhite": {
+    "name": "non-Hispanic White",
+    "pct": [null, null, null, null, 91.97, null, null, 62.95, 51.88, 43.20, 34.98, 33.31, 30.89]
+  }
+}

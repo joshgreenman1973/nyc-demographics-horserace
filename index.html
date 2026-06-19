@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Who lives here &middot; New York City's population by race and ethnicity, 1900&ndash;2020</title>
+<meta name="description" content="An animated bar-chart race of New York City's population by race and ethnicity from the 1900 census to 2020, built on U.S. Census Bureau figures.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-kicker">New York City &middot; every census, 1900 to 2020</span>
+    <h1 class="brand-mark">Who lives here</h1>
+    <span class="brand-sub">The city's population by race and ethnicity, decade by decade</span>
+  </div>
+  <div class="topbar-right">
+    <a class="source" href="methodology.html">Methodology &amp; sources</a>
+    <button id="aiCaution" class="ai-caution" type="button">AI caution</button>
+  </div>
+</header>
+
+<section class="clock" aria-label="census year">
+  <button id="restart" class="transport restart" title="Restart" aria-label="Restart">&#x21BA;</button>
+  <button id="play" class="transport play" title="Play / pause" aria-label="Play or pause">&#10073;&#10073;</button>
+  <div class="year-wrap">
+    <div id="era" class="era">the immigrant city</div>
+    <div id="year" class="year">1900</div>
+    <input id="scrub" class="scrub" type="range" min="0" max="1000" value="0" step="1" aria-label="Scrub through census years">
+  </div>
+  <div class="speeds" role="group" aria-label="Playback speed">
+    <button class="speed" data-speed="0.5">0.5&times;</button>
+    <button class="speed is-active" data-speed="1">1&times;</button>
+    <button class="speed" data-speed="2">2&times;</button>
+  </div>
+</section>
+
+<section class="modebar" role="group" aria-label="Measure">
+  <span class="modebar-label">Measure</span>
+  <div class="mode-toggle">
+    <button class="mode is-active" data-mode="count">Number of people</button>
+    <button class="mode" data-mode="share">Share of city</button>
+  </div>
+  <span id="modeHint" class="modebar-hint">number of New Yorkers in each group, decade by decade</span>
+</section>
+
+<main class="stage">
+  <div id="track" class="track"><!-- lanes injected by app.js --></div>
+</main>
+
+<p id="hispNote" class="hisp-note">
+  <strong>Hispanic or Latino</strong> is an ethnicity the census counts separately. Most Hispanic New Yorkers are also counted inside a race bar &mdash; historically most often White &mdash; so this bar overlaps the others and is not additive. Most Hispanic New Yorkers mark &ldquo;some other race&rdquo; or two or more races, which land in <strong>Other or multiracial</strong> &mdash; not White.
+</p>
+
+<footer class="footnote">
+  <p id="footLede">Each bar is one census count. Between censuses the bars glide to show the trend; figures are exact only at each decade. A consistent color follows each group across the century.</p>
+  <p class="src">Source: U.S. Census Bureau &mdash; 1900&ndash;1990 from Gibson &amp; Jung, Working Paper No. 76 (New York city table); 2000&ndash;2020 from the decennial census. See the <a href="methodology.html">methodology</a> for definitions, the Hispanic-origin caveat and the 2020 race-coding note.</p>
+</footer>
+
+<div id="caution" class="caution-pop" hidden>
+  <div class="caution-card">
+    <button class="caution-close" id="cautionClose" aria-label="Close">&times;</button>
+    <h2>How this was built &amp; what to double-check</h2>
+    <ul id="cautionList"></ul>
+    <p class="caution-foot">Built with AI assistance. Numbers are sourced and computed transparently &mdash; see the <a href="methodology.html">methodology</a>.</p>
+  </div>
+</div>
+
+<script src="app.js?v=2"></script>
+</body>
+</html>

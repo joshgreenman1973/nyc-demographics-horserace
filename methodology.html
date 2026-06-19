@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methodology &amp; sources &middot; Who lives here</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{ --paper:#f6f1e7; --ink:#16130e; --ink-dim:#5d574a; --line:#cfc6b2; --rule:#16130e; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--paper); color:var(--ink); font-family:"Inter",system-ui,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased; }
+  .wrap{ max-width:760px; margin:0 auto; padding:40px 26px 80px; }
+  a.back{ font-weight:600; font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--ink-dim);
+    text-decoration:none; border-bottom:1px solid var(--line); }
+  a.back:hover{ color:var(--ink); border-color:var(--ink); }
+  h1{ font-family:"Fraunces",Georgia,serif; font-weight:800; font-size:clamp(30px,5vw,44px); margin:18px 0 6px; line-height:1.04; }
+  .lede{ color:var(--ink-dim); font-size:16px; margin:0 0 28px; }
+  h2{ font-family:"Fraunces",Georgia,serif; font-weight:600; font-size:23px; margin:34px 0 10px;
+    border-top:2px solid var(--rule); padding-top:16px; }
+  p, li{ font-size:15px; }
+  code{ background:#ece4d3; padding:1px 5px; font-size:13.5px; }
+  table{ border-collapse:collapse; width:100%; margin:14px 0; font-size:13px; }
+  th, td{ border:1px solid var(--line); padding:6px 8px; text-align:right; font-variant-numeric:tabular-nums; }
+  th:first-child, td:first-child{ text-align:left; }
+  thead th{ background:#ece4d3; }
+  .note{ background:#efe8d9; border:1px solid var(--line); padding:14px 16px; margin:16px 0; font-size:14px; }
+  a{ color:#7c1d12; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">&larr; Back to the chart</a>
+  <h1>Methodology &amp; sources</h1>
+  <p class="lede">Every number in this chart comes from the U.S. Census Bureau. Here is exactly where it comes from, how each category is defined, what is interpolated and what to be careful about.</p>
+
+  <h2>What the chart shows</h2>
+  <p>It is a bar-chart race of New York City's population by race and ethnicity at each decennial census from 1900 to 2020. The five-borough City of New York was consolidated in 1898, so 1900 is the first census of the city in its modern boundaries — that is why the series starts there and why the geography stays essentially constant across all 13 censuses.</p>
+  <p>Two views are available:</p>
+  <ul>
+    <li><strong>Number of people</strong> — the count of New Yorkers in each group. All five series are shown, including Hispanic or Latino.</li>
+    <li><strong>Share of city</strong> — each group as a percentage of the city. Only the race-alone groups are shown (White, Black, Asian and Pacific Islander, Other or multiracial) so that the bars sum to roughly 100%.</li>
+  </ul>
+
+  <h2>Sources</h2>
+  <ul>
+    <li><strong>1900&ndash;1990:</strong> Campbell Gibson and Kay Jung, <em>Historical Census Statistics on Population Totals by Race, 1790 to 1990, and by Hispanic Origin, 1970 to 1990, for Large Cities and Other Urban Places in the United States</em>, U.S. Census Bureau, Population Division Working Paper No. 76 (2005) — the New York city table. <a href="https://www.census.gov/library/working-papers/2005/demo/POP-twps0076.html" target="_blank" rel="noopener">census.gov</a></li>
+    <li><strong>2000, 2010, 2020:</strong> U.S. Census Bureau decennial census (Summary File 1 and the P.L. 94-171 redistricting files), New York City.</li>
+    <li>Figures were compiled and cross-checked against the Census Bureau via the reference table at <a href="https://en.wikipedia.org/wiki/Demographic_history_of_New_York_City" target="_blank" rel="noopener">Demographic history of New York City</a>, and the 2020 shares were confirmed against the New York City Department of City Planning's 2020 census materials.</li>
+  </ul>
+
+  <h2>How the categories are defined</h2>
+  <p><strong>Race-alone categories.</strong> White, Black, Asian and Pacific Islander, and Other or multiracial are reported as "race alone." They sum to about 100% in every year. "Other or multiracial" bundles American Indian and Alaska Native, "some other race," and (from 2000, when the census first allowed it) people reporting two or more races.</p>
+  <div class="note">
+    <strong>The Hispanic-origin caveat.</strong> Hispanic or Latino is an <em>ethnicity</em>, not a race, and the census counts it separately. A Hispanic New Yorker is also counted inside one of the race bars — historically most often White, more recently often "some other race" or two or more races. That means the Hispanic bar <strong>overlaps</strong> the race bars and is <strong>not additive</strong> with them. It is included because Hispanic New Yorkers are now the city's largest or second-largest group and leaving them out would hide the single biggest demographic story of the last 60 years. The on-screen note and this caveat make the overlap explicit. The Hispanic series is shown only in the "Number of people" view, and is excluded from "Share of city" precisely so that the share bars can sum to 100%.
+  </div>
+  <p><strong>Non-Hispanic White.</strong> The data table below also lists non-Hispanic White (White and not Hispanic), which the census reports for 1940 and continuously from 1970. It is not drawn as a separate bar on the chart, because the difference between race-alone White and non-Hispanic White is only the small slice of Hispanic New Yorkers who mark their race as White &mdash; most mark &ldquo;some other race&rdquo; or two or more races instead, so that slice is far smaller than the full Hispanic population and showing it on the White bar was more confusing than clarifying. It is kept in the table for reference.</p>
+
+  <h2>What is computed, and what is interpolated</h2>
+  <p><strong>Counts.</strong> Person counts are derived from each group's published percentage multiplied by the census total for that year: <code>count = (share / 100) &times; total</code>. Because the published shares are rounded to two decimals, a derived count can differ from the Census Bureau's own published count by a small rounding amount (at most a few hundred people in the early, tiny categories). The city totals themselves are the published census totals.</p>
+  <p><strong>Interpolation.</strong> A census is taken once a decade. To animate the chart, values between two censuses are linearly interpolated, so the bars glide rather than jump. <strong>The figures are exact only at each decade</strong> (when the year reads 1900, 1910, … 2020). Pause on a census year, or read the methodology table below, for the real numbers. A group that the census had not yet counted grows in from zero at the decade it first appears.</p>
+
+  <h2>A note on 2020</h2>
+  <p>Between 2010 and 2020 the race-alone White share falls sharply (44.0% to 34.1%) and "Other or multiracial" jumps (17.7% to 28.1%). Part of this is real change, but part is a methodological shift: in 2020 the Census Bureau changed how it coded write-in race responses, and far more people — especially Hispanic respondents — were classified as "some other race" or "two or more races" rather than White. The non-Hispanic White share, which is less affected, fell much more gently (33.3% to 30.9%). Read the 2010-to-2020 race-alone change with that in mind.</p>
+
+  <h2>The full data</h2>
+  <p>Shares as used by the chart (race alone, except where noted). The Hispanic and non-Hispanic White columns overlap the race columns and do not add into the 100%.</p>
+  <table>
+    <thead><tr><th>Year</th><th>Total</th><th>White</th><th>Black</th><th>Asian/PI</th><th>Other</th><th>Hispanic</th><th>NH White</th></tr></thead>
+    <tbody>
+      <tr><td>1900</td><td>3,437,202</td><td>98.04</td><td>1.76</td><td>0.19</td><td>0.00</td><td>&mdash;</td><td>&mdash;</td></tr>
+      <tr><td>1910</td><td>4,766,883</td><td>97.95</td><td>1.92</td><td>0.12</td><td>0.01</td><td>&mdash;</td><td>&mdash;</td></tr>
+      <tr><td>1920</td><td>5,620,048</td><td>97.14</td><td>2.71</td><td>0.14</td><td>0.00</td><td>&mdash;</td><td>&mdash;</td></tr>
+      <tr><td>1930</td><td>6,930,446</td><td>95.08</td><td>4.73</td><td>0.19</td><td>0.01</td><td>&mdash;</td><td>&mdash;</td></tr>
+      <tr><td>1940</td><td>7,454,995</td><td>93.59</td><td>6.15</td><td>0.24</td><td>0.01</td><td>1.62</td><td>91.97</td></tr>
+      <tr><td>1950</td><td>7,891,957</td><td>90.17</td><td>9.47</td><td>0.27</td><td>0.08</td><td>&mdash;</td><td>&mdash;</td></tr>
+      <tr><td>1960</td><td>7,781,984</td><td>85.33</td><td>13.98</td><td>0.55</td><td>0.13</td><td>&mdash;</td><td>&mdash;</td></tr>
+      <tr><td>1970</td><td>7,894,862</td><td>76.62</td><td>21.13</td><td>1.20</td><td>1.06</td><td>16.20</td><td>62.95</td></tr>
+      <tr><td>1980</td><td>7,071,639</td><td>60.72</td><td>25.23</td><td>3.27</td><td>10.77</td><td>19.88</td><td>51.88</td></tr>
+      <tr><td>1990</td><td>7,322,564</td><td>52.26</td><td>28.71</td><td>7.00</td><td>12.02</td><td>24.36</td><td>43.20</td></tr>
+      <tr><td>2000</td><td>8,008,278</td><td>44.66</td><td>26.59</td><td>9.90</td><td>18.85</td><td>26.98</td><td>34.98</td></tr>
+      <tr><td>2010</td><td>8,175,133</td><td>44.00</td><td>25.55</td><td>12.77</td><td>17.68</td><td>28.58</td><td>33.31</td></tr>
+      <tr><td>2020</td><td>8,804,190</td><td>34.09</td><td>22.08</td><td>15.73</td><td>28.11</td><td>28.29</td><td>30.89</td></tr>
+    </tbody>
+  </table>
+  <p style="color:var(--ink-dim); font-size:13px;">Shares are percentages of the total city population. Em dashes mark years the census did not separately tabulate that group.</p>
+
+  <h2>Limitations</h2>
+  <ul>
+    <li>Race and ethnicity categories, and how people answer them, have changed enormously across 120 years. A "White" New Yorker in 1900 and in 2020 were counted under very different rules and self-understandings. Treat the long arc as broadly comparable, not precisely so.</li>
+    <li>The Asian and Pacific Islander and "Other" categories were tiny and unevenly recorded before 1970; small early figures carry more uncertainty.</li>
+    <li>This piece covers the city as a whole. It does not show borough or neighborhood patterns, which differ sharply.</li>
+    <li>Built with AI assistance. The data, definitions and calculations are laid out here so any figure can be checked against the Census Bureau sources above.</li>
+  </ul>
+</div>
+</body>
+</html>
