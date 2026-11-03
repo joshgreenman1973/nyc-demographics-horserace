@@ -233,7 +233,7 @@ async function init(){
   });
 
   const cautionBullets = [
-    'Every figure traces to the U.S. Census Bureau — the 1900-1990 numbers from the bureau’s historical compilation (Gibson and Jung, Working Paper No. 76, New York city table) and 2000-2020 from the decennial census. Nothing is estimated or invented.',
+    'Every figure traces to the U.S. Census Bureau — the 1900-1990 numbers from the bureau’s historical compilation (Gibson and Jung, Working Paper No. 76, New York city table) and 2000-2020 from the decennial census.',
     'White, Black, Asian and Pacific Islander, and Other or multiracial are “race alone” categories and sum to about 100% in every year.',
     'Hispanic or Latino is an ethnicity, counted separately by the census. Most Hispanic New Yorkers are also inside a race bar (historically most often White), so the Hispanic bar is not additive with the others. It is shown only in the count view, with this caveat on screen.',
     'The 2020 drop in race-alone White and the jump in “Other or multiracial” partly reflects a change in how the census coded race that year, especially for Hispanic respondents — not only real population change.',
